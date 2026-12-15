@@ -195,6 +195,7 @@ extension CacheTool: APICacheTool {
                 case let .success(value):
                     if value.expiry.isExpired {
                         completion(.failure(APICacheError.expire(key: key, data: value.object)))
+                        return
                     }
                     completion(.success(value.object))
                 case let .failure(error):
