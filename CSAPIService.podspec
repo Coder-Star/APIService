@@ -31,7 +31,7 @@ Pod::Spec.new do |s|
     s.subspec 'Cache' do |cache|
         cache.source_files = 'APIService/Classes/Cache/**/*'
         cache.dependency 'CSAPIService/Core'
-        cache.dependency 'Cache','6.0.0'
+        cache.dependency 'Cache','6.1.0'
     end
 
 

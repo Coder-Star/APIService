@@ -21,7 +21,7 @@ let package = Package(
         ),
         .package(
             url: "https://github.com/hyperoslo/Cache.git",
-            exact: "6.0.0"
+            exact: "6.1.0"
         )
     ],
     targets: [

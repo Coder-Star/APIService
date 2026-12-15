@@ -23,7 +23,7 @@ https://github.com/Coder-Star/APIService.git
 import APIService
 ```
 
-该 package 的最低 iOS 版本为 `13.0`，并会自动解析 `Alamofire 5.8.1` 与 `Cache 6.0.0`。
+该 package 的最低 iOS 版本为 `13.0`，并会自动解析 `Alamofire 5.8.1` 与 `Cache 6.1.0`。
 
 ### CocoaPods
 

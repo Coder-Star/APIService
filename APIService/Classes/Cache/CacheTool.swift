@@ -152,9 +152,9 @@ extension CacheTool: APICacheTool {
             case .memoryAndDisk:
                 try getStorage().async.setObject(data, forKey: key, expiry: resultExpiry) { result in
                     switch result {
-                    case let .value(value):
+                    case let .success(value):
                         completion?(.success(value))
-                    case let .error(error):
+                    case let .failure(error):
                         completion?(.failure(error))
                     }
                 }
@@ -192,12 +192,12 @@ extension CacheTool: APICacheTool {
             let storage = try getStorage()
             storage.async.entry(forKey: key) { result in
                 switch result {
-                case let .value(value):
+                case let .success(value):
                     if value.expiry.isExpired {
                         completion(.failure(APICacheError.expire(key: key, data: value.object)))
                     }
                     completion(.success(value.object))
-                case let .error(error):
+                case let .failure(error):
                     completion(.failure(error))
                 }
             }
